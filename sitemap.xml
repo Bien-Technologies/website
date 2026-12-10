@@ -1,85 +1,99 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-<!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->
-
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url>
-  <loc>https://bientechnologies.com/</loc>
-  <lastmod>2020-06-12T08:49:35+00:00</lastmod>
-  <priority>1.00</priority>
+<loc>https://bientechnologies.com/</loc>
+<lastmod>2026-11-28T00:00:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>1</priority>
 </url>
 <url>
-  <loc>https://bientechnologies.com/cloud-infrastructure.html</loc>
-  <lastmod>2020-06-10T10:49:47+00:00</lastmod>
-  <priority>0.80</priority>
+<loc>https://bientechnologies.com/skilluna/</loc>
+<lastmod>2026-11-28T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.95</priority>
 </url>
 <url>
-  <loc>https://bientechnologies.com/artificial-intelligence.html</loc>
-  <lastmod>2020-06-11T08:53:23+00:00</lastmod>
-  <priority>0.80</priority>
+<loc>https://bientechnologies.com/solutions/</loc>
+<lastmod>2026-11-28T00:00:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.95</priority>
 </url>
 <url>
-  <loc>https://bientechnologies.com/marketing-analytics.html</loc>
-  <lastmod>2020-06-11T11:54:26+00:00</lastmod>
-  <priority>0.80</priority>
+<loc>https://bientechnologies.com/vitalis/</loc>
+<lastmod>2026-11-28T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.85</priority>
 </url>
 <url>
-  <loc>https://bientechnologies.com/open-source-customisation.html</loc>
-  <lastmod>2020-06-10T14:13:11+00:00</lastmod>
-  <priority>0.80</priority>
+<loc>https://bientechnologies.com/responsible-ai/</loc>
+<lastmod>2026-11-28T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.85</priority>
 </url>
 <url>
-  <loc>https://bientechnologies.com/data-analytics.html</loc>
-  <lastmod>2020-06-10T14:07:40+00:00</lastmod>
-  <priority>0.80</priority>
+<loc>https://bientechnologies.com/platform/</loc>
+<lastmod>2026-11-28T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-  <loc>https://bientechnologies.com/machine-learning.html</loc>
-  <lastmod>2020-06-10T14:19:55+00:00</lastmod>
-  <priority>0.80</priority>
+<loc>https://bientechnologies.com/company/</loc>
+<lastmod>2026-11-28T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-  <loc>https://bientechnologies.com/data-science.html</loc>
-  <lastmod>2020-06-10T14:08:49+00:00</lastmod>
-  <priority>0.80</priority>
+<loc>https://bientechnologies.com/contact/</loc>
+<lastmod>2026-11-28T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-  <loc>https://bientechnologies.com/app-development.html</loc>
-  <lastmod>2020-06-11T14:52:34+00:00</lastmod>
-  <priority>0.80</priority>
+<loc>https://bientechnologies.com/privacy/</loc>
+<lastmod>2026-11-28T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-  <loc>https://bientechnologies.com/website-development.html</loc>
-  <lastmod>2020-06-11T15:01:34+00:00</lastmod>
-  <priority>0.80</priority>
+<loc>https://bientechnologies.com/accessibility/</loc>
+<lastmod>2026-11-28T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-  <loc>https://bientechnologies.com/robotic-process-automation.html</loc>
-  <lastmod>2020-06-11T15:13:01+00:00</lastmod>
-  <priority>0.80</priority>
+<loc>https://bientechnologies.com/solutions/bfsi/</loc>
+<lastmod>2026-11-28T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.85</priority>
 </url>
 <url>
-  <loc>https://bientechnologies.com/data-engineering.html</loc>
-  <lastmod>2020-06-11T15:20:49+00:00</lastmod>
-  <priority>0.80</priority>
+<loc>https://bientechnologies.com/solutions/insurance/</loc>
+<lastmod>2026-11-28T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.85</priority>
 </url>
 <url>
-  <loc>https://bientechnologies.com/digital-marketing.html</loc>
-  <lastmod>2020-06-12T08:49:35+00:00</lastmod>
-  <priority>0.64</priority>
+<loc>https://bientechnologies.com/solutions/automobile/</loc>
+<lastmod>2026-11-28T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.85</priority>
 </url>
 <url>
-  <loc>https://bientechnologies.com/software-development.html</loc>
-  <lastmod>2020-06-12T08:49:35+00:00</lastmod>
-  <priority>0.64</priority>
+<loc>https://bientechnologies.com/solutions/education/</loc>
+<lastmod>2026-11-28T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.85</priority>
 </url>
 <url>
-  <loc>https://bientechnologies.com/website-designing.html</loc>
-  <lastmod>2020-06-12T08:49:35+00:00</lastmod>
-  <priority>0.64</priority>
+<loc>https://bientechnologies.com/solutions/aviation/</loc>
+<lastmod>2026-11-28T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.85</priority>
+</url>
+<url>
+<loc>https://bientechnologies.com/solutions/enterprise-teams/</loc>
+<lastmod>2026-11-28T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.85</priority>
 </url>
 </urlset>

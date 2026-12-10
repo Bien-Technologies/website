@@ -1,0 +1,9 @@
+/elevate            https://bienelevate.com/?utm_source=bientechnologies.com&utm_medium=redirect     301
+/elevate/*          https://bienelevate.com/?utm_source=bientechnologies.com&utm_medium=redirect     301
+/bienelevate        https://bienelevate.com/?utm_source=bientechnologies.com&utm_medium=redirect     301
+/roleplay           https://bienelevate.com/?utm_source=bientechnologies.com&utm_medium=redirect     301
+/try                https://vocixa.com/?utm_source=bientechnologies.com&utm_medium=redirect          302
+/vitals             /vitalis/                                                                        301
+/monitoring         /vitalis/                                                                        301
+/demo               /contact/                                                                        302
+
